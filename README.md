@@ -1,119 +1,116 @@
-
 # Hey, I'm Khushi Agrawal 👋
 
-I like exploring what technology can do, experimenting with ideas, and turning those ideas into things that actually work.
+**AI Engineer | Agentic AI | DevOps & Cloud Engineering**
 
-I'm a Computer Science & Engineering (AI) graduate who enjoys exploring the intersection of **Artificial Intelligence, Machine Learning, Software Development and Cloud Technologies**. From building AI-powered applications to experimenting with deployment pipelines and data-driven systems, I enjoy learning by building.
+Computer Science & Engineering (AI) graduate from VIIT Pune. I build AI-powered applications, agentic workflows, and automated cloud infrastructure using Python, LLMs, Linux, Docker, AWS, and CI/CD.
 
-I don't just want to understand how technologies work — I want to explore what I can build with them. 🚀
+My work combines AI engineering with practical software development and infrastructure automation — from building LangGraph-based agents to deploying applications on AWS.
 
+## 🛠️ Technical Skills
 
-## 🧠 What I'm Curious About
+| Domain | Technologies |
+|---|---|
+| **Programming** | Python, C++, SQL, JavaScript, Bash |
+| **AI & Machine Learning** | PyTorch, TensorFlow, Scikit-learn, NLP, Transformers |
+| **Generative & Agentic AI** | LangGraph, LLMs, RAG, Qdrant, Groq, Llama 3 |
+| **Backend Development** | FastAPI, Flask, Node.js, Express, REST APIs, Pydantic |
+| **Cloud & DevOps** | AWS EC2, Docker, Terraform, GitHub Actions, CI/CD, Nginx |
+| **Linux & Monitoring** | RHEL, CentOS, Systemd, Bash Scripting, Prometheus, Grafana |
+| **Databases & Tools** | MySQL, PostgreSQL, Git, Pandas, NumPy |
 
-- 🤖 **Artificial Intelligence & ML** — building intelligent systems, experimenting with models, and exploring real-world applications.
-- 🧬 **Generative AI & NLP** — exploring LLMs, transformers, semantic search, and AI-powered applications.
-- 📊 **Data Science** — discovering patterns, extracting insights, and transforming data into meaningful decisions.
-- ☁️ **Cloud & DevOps** — deploying applications, automating workflows, and exploring scalable infrastructure.
-- 💻 **Software Development** — building applications, working with APIs, and solving problems through code.
+## 🚀 Featured Projects
 
+### 1. AutoDeploy.AI — Agentic MLOps & Self-Healing Control Plane
 
-## 🔭 Things I've Built
+**Python · FastAPI · LangGraph · Groq · Docker · Terraform · AWS · GitHub Actions**
 
-### 🌡️ [Urban Heat Island Mitigation AI](https://github.com/khushiagrawal-ai/UHI-Mit-AI)
-An AI-powered platform exploring how technology can help analyze urban heat and support sustainable cities.
+- Built automated CI/CD pipelines with ML regression gates and Trivy security scanning.
+- Developed a LangGraph agent for CI failure analysis, patch verification and automated PR creation.
+- Implemented AWS infrastructure provisioning, canary deployments and Prometheus-based monitoring.
+- Achieved 75% CI auto-remediation and sub-12-second SLO-triggered rollback in project tests.
 
-- Integrated Qdrant for vector-based retrieval and semantic search.
-- Leveraged Groq AI to generate intelligent urban heat mitigation recommendations.
-- Built interactive dashboards for urban climate and environmental analysis.
+### 2. OpsSentinel AI — Autonomous Linux/Cloud Incident Response
 
-<sub>Next.js · TypeScript · Qdrant · Groq AI</sub>
+**Python · LangGraph · Qdrant · Groq · FastAPI · RHEL · Next.js**
 
+- Developed a multi-agent workflow for Linux incident detection, root cause analysis and remediation.
+- Implemented RAG using Qdrant and 12+ Linux SOP runbooks for contextual troubleshooting.
+- Integrated RHEL telemetry, human approval and verified remediation workflows.
+- Reduced simulated MTTD/MTTR by approximately 55% across tested failure scenarios.
 
-### 💳 Credit Card Fraud Detection
-Exploring how machine learning can identify suspicious financial transactions and tackle class-imbalanced datasets.
+### 3. Urban Heat Island Mitigation AI
 
-- Built a machine learning pipeline for fraud detection.
-- Applied SMOTE to handle class imbalance.
-- Achieved ROC-AUC of 0.98.
-- Implemented real-time predictions through a Streamlit application.
+**Next.js · TypeScript · Qdrant · Groq AI · Vercel**
 
-<sub>Python · Scikit-learn · SMOTE · Streamlit</sub>
+- Built a semantic retrieval system using Qdrant for climate-related data.
+- Integrated Groq AI to generate context-aware urban heat mitigation recommendations.
+- Developed multi-city dashboards for temperature, air quality and vegetation analysis.
 
+### 4. Credit Card Fraud Detection
 
-### ☁️ AutoDeploy.AI
-Exploring the intersection of machine learning applications and automated deployment.
+**Python · Scikit-learn · SMOTE · Streamlit**
 
-- Containerized an ML application using Docker.
-- Automated build, test and deployment workflows using GitHub Actions.
-- Deployed the application on AWS EC2.
-- Configured Nginx as a reverse proxy.
+- Developed a machine learning pipeline for detecting suspicious transactions.
+- Applied SMOTE to address class imbalance and achieved 0.98 ROC-AUC.
+- Integrated real-time fraud predictions through a Streamlit application.
 
-<sub>Docker · GitHub Actions · AWS EC2 · Nginx</sub>
+### 5. Expense Voucher Management System
 
+**React · Node.js · Express · MySQL · JWT**
 
-### 💼 Expense Voucher Management System
-A full-stack application designed to simplify digital expense management and approval workflows.
+- Developed a full-stack expense management and approval application.
+- Implemented JWT authentication, role-based access control and password hashing.
+- Designed relational database schemas and digital signature workflows.
 
-- Implemented role-based access control.
-- Designed a normalized MySQL database.
-- Integrated JWT authentication and password hashing.
-- Built digital signature upload and validation workflows.
+## 💼 Experience
 
-<sub>React · Node.js · Express · MySQL · JWT</sub>
+**Jr. Linux & Cloud Automation Engineer Intern — GIP Technologies**
+*Jan 2026 – Jun 2026*
 
+- Automated RHEL administration using Bash scripts and Systemd services.
+- Deployed applications on AWS EC2 and configured SSH and Nginx.
+- Worked on CI/CD practices, server monitoring and operational runbooks.
 
-## 🛠️ My Toolbox
+**AI Software Development Intern — EduPlusCampus**
+*Jun 2024 – Dec 2024*
 
-### Languages
-`Python` `SQL` `C++` `Bash` `JavaScript`
+- Developed an AI Timetable Generator for college-wide scheduling.
+- Implemented scheduling logic using teacher availability, working hours and constraints.
+- Collaborated with engineers to debug and improve AI features.
 
-### AI / ML & Data Science
-`PyTorch` `TensorFlow` `Scikit-learn` `Pandas` `NumPy` `OpenCV` `NLP` `Transformers`
+**Web Development Intern — Hindavi Softech**
+*Jan 2023 – Mar 2023*
 
-### Generative AI
-`LLMs` `Generative AI` `Semantic Search` `AI Applications`
+- Developed and deployed a responsive website using HTML, CSS and JavaScript.
 
-### Web & Backend
-`React` `Node.js` `Express` `Flask` `Streamlit` `REST APIs`
+## 🎓 Education
 
-### Cloud & DevOps
-`AWS` `Docker` `GitHub Actions` `Linux` `RHEL` `Nginx`
+**B.Tech — Computer Science & Engineering (Artificial Intelligence)**  
+Vishwakarma Institute of Information Technology, Pune  
+CGPA: 9.07 | 2026
 
-### Databases & Visualization
-`MySQL` `PostgreSQL` `Power BI` `Tableau` `Matplotlib` `Seaborn`
-
-
-## 🎓 A Little About My Journey
-
-- 🎓 B.Tech in Computer Science & Engineering (Artificial Intelligence) — VIIT Pune | CGPA: 9.07
-- 🎓 Diploma in Computer Engineering — Government Polytechnic, Jalna | 89.66%
-- 💼 AI Software Development Intern — EduPlusCampus
-- ☁️ Jr. Linux & Cloud Automation Engineer Intern — GIP Technologies
-- 🌐 Web Development Intern — Hindavi Softech
-
+**Diploma — Computer Engineering**  
+Government Polytechnic, Jalna  
+Percentage: 89.66% | 2023
 
 ## 📜 Certifications
 
 - AWS — Fundamentals of Architecting on AWS
 - IBM — Full Stack Software Developer
-- NASSCOM — MERN Stack
-- IBM — Generative AI: Elevate your Software Development Career
-- Google Cloud Professional Machine Learning Engineer — LinkedIn Learning
-- MLOps Essentials: Model Development and Integration — LinkedIn Learning
+- IBM — Generative AI: Elevate Your Software Development Career
+- Google Cloud — Professional Machine Learning Engineer (LinkedIn Learning)
+- LinkedIn Learning — MLOps Essentials: Model Development and Integration
 
+## 📊 GitHub Activity
 
-## 🌱 Currently
+![](https://github-readme-stats.vercel.app/api?username=khushiagrawal-ai&show_icons=true&theme=transparent&hide_border=true)
 
-Exploring new technologies, strengthening my foundations, building projects, and looking for opportunities where I can contribute, learn, and grow as an engineer.
-
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=khushiagrawal-ai&layout=compact&theme=transparent&hide_border=true)
 
 ## 🤝 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/)
-- 💻 [GitHub](https://github.com/khushiagrawal-ai)
-- 📧 khushi26124@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/khushi-s-agrawal2617/
+- **GitHub:** https://github.com/khushiagrawal-ai
+- **Email:** khushi26124@gmail.com
 
-
-<p align="center">
-  <i>Curiosity starts the idea. Code brings it to life. ✨</i>
-</p>
+*Open to opportunities in AI Engineering, Agentic AI, DevOps and Cloud Engineering.*
