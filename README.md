@@ -103,9 +103,7 @@ Percentage: 89.66% | 2023
 
 ## 📊 GitHub Activity
 
-![](https://github-readme-stats.vercel.app/api?username=khushiagrawal-ai&show_icons=true&theme=transparent&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=khushiagrawal-ai&layout=compact&theme=transparent&hide_border=true)
+My repositories showcase hands-on work in AI/ML, Agentic AI, Python development, Linux automation, cloud infrastructure and full-stack applications.
 
 ## 🤝 Let's Connect
 
